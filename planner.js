@@ -1,4 +1,4 @@
-﻿const D = 864e5,
+﻿ const D = 864e5,
   $ = (id) => document.getElementById(id);
 const SCHEDULE_TIME_ZONE = 'Africa/Cairo';
 const timeZoneFormatter = new Intl.DateTimeFormat('en-u-ca-gregory-nu-latn', {
